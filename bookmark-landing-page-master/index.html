@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Bookmark landing page</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+    <nav>
+      <div class="left">
+        <img src="images/logo-bookmark.svg" alt="logo-bookmark">
+      </div>
+      <div class="right">
+        <a href="">FEATURES</a>
+        <a href="">PRICING</a>
+        <a href="">CONTACT</a>
+        <a href="" id="login-btn">LOGIN</a>
+
+      </div>
+    </nav>
+    <main>
+      <section class="banner">
+        <div class="banner-left">  
+          <div class="banner-left-positon">
+            <h1>A Simple Bookmark Manager</h1>
+          
+            <p>A clean and simple interface to organize your favourite websites. Open a new browser tab and see your sites load
+              instantly. Try it for free.</p>
+            <div class="get-it-btns">
+              <a href="" id="Chrome-btn">Get it on Chrome</a>
+              <a href="" id="Firefox-btn">Get it on Firefox</a>
+            </div>
+          </div>
+         
+          
+        </div>
+        <div class="banner-right">
+          <img src="images/illustration-hero.svg" alt="tablet ">
+          <div class="shape-postion">
+            <div class="shape"></div>
+          </div>
+          
+        </div>
+      </section>
+
+      <section class="features">
+        <h1>Features</h1>
+
+        <p>Our aim is to make it quick and easy for you to access your <br> favourite websites. 
+        Your bookmarks sync between your devices <br> so you can access them on the go.</p>
+      </section>
+
+      <section class="choose-image">
+        <div class="text-options">
+          <h5 id="h5-1" onclick="st1()">Simple Bookmarking</h5>
+          <h5 id="h5-2" onclick="st2()">Speedy Searching</h5>
+          <h5 id="h5-3" onclick="st3()">Easy Sharing</h5>
+        </div>
+        
+
+        <div class="stripe">
+          <div class="stripe1" id="st1"></div>
+          <div class="stripe2" id="st2"></div>
+          <div class="stripe3" id="st3"></div>
+        </div>
+
+      </section>
+
+      <section class="changing-article">
+        <div class="changing-article-left">
+          <img src="images/illustration-features-tab-1.svg" alt="tablet2">
+          <div class="shape-position2">
+          <div class="shape2"></div>
+        </div>
+        </div>
+        <div class="changing-article-right">
+          <div class="changing-article-position">
+            <h2>Bookmark in one click</h2>
+          
+          <p> Organize your bookmarks however you like. Our simple drag-and-drop interface 
+           gives you complete control over how you manage your favourite sites</p>
+
+           <a href="">More Info</a>
+          </div>
+          
+        </div>
+        
+      </section>
+    </main>
+  
+      <footer class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+      Coded by <a href="#">Your Name Here</a>.
+    </footer>
+
+    <script>
+      const stripe1 = document.getElementById("st1");
+      const stripe2 = document.getElementById("st2");
+      const stripe3 = document.getElementById("st3");
+
+      function st1(){
+        const h51 = document.getElementById("h5-1");
+        stripe1.style.backgroundColor = " hsl(0, 94%, 66%)";
+        stripe2.style.backgroundColor = " rgb(139, 139, 139) ";
+        stripe3.style.backgroundColor = " rgb(139, 139, 139) ";
+      }
+
+       function st2(){
+        const h52 = document.getElementById("h5-2");
+        stripe2.style.backgroundColor = " hsl(0, 94%, 66%)";
+        stripe1.style.backgroundColor = " rgb(139, 139, 139) ";
+        stripe3.style.backgroundColor = " rgb(139, 139, 139) ";
+      }
+
+       function st3(){
+        const h53 = document.getElementById("h5-3");
+        stripe3.style.backgroundColor = " hsl(0, 94%, 66%)";
+        stripe2.style.backgroundColor = " rgb(139, 139, 139) ";
+        stripe1.style.backgroundColor = " rgb(139, 139, 139) ";
+      }
+    </script>
+</body>
+</html>
